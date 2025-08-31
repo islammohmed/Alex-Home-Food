@@ -1,0 +1,6 @@
+@Alex_Home_Food.API_HostAddress = http://localhost:5250
+
+GET {{Alex_Home_Food.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

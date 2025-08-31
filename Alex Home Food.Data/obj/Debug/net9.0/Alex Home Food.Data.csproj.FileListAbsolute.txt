@@ -1,0 +1,17 @@
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Data\bin\Debug\net9.0\Alex Home Food.Data.deps.json
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Data\bin\Debug\net9.0\Alex Home Food.Data.runtimeconfig.json
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Data\bin\Debug\net9.0\Alex Home Food.Data.dll
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Data\bin\Debug\net9.0\Alex Home Food.Data.pdb
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Data\bin\Debug\net9.0\Alex Home Food.Entity.dll
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Data\bin\Debug\net9.0\Alex Home Food.Entity.pdb
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Data\obj\Debug\net9.0\Alex Home Food.Data.csproj.AssemblyReference.cache
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Data\obj\Debug\net9.0\Alex Home Food.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Data\obj\Debug\net9.0\Alex Home Food.Data.AssemblyInfoInputs.cache
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Data\obj\Debug\net9.0\Alex Home Food.Data.AssemblyInfo.cs
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Data\obj\Debug\net9.0\Alex Home Food.Data.csproj.CoreCompileInputs.cache
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Data\obj\Debug\net9.0\Alex Hom.06563509.Up2Date
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Data\obj\Debug\net9.0\Alex Home Food.Data.dll
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Data\obj\Debug\net9.0\refint\Alex Home Food.Data.dll
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Data\obj\Debug\net9.0\Alex Home Food.Data.pdb
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Data\obj\Debug\net9.0\Alex Home Food.Data.genruntimeconfig.cache
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Data\obj\Debug\net9.0\ref\Alex Home Food.Data.dll

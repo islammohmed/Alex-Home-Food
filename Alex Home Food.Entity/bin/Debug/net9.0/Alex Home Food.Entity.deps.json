@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Alex Home Food.Entity/1.0.0": {
+        "runtime": {
+          "Alex Home Food.Entity.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Alex Home Food.Entity/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

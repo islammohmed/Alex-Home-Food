@@ -1,0 +1,19 @@
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\bin\Debug\net9.0\Alex Home Food.Business.deps.json
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\bin\Debug\net9.0\Alex Home Food.Business.dll
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\bin\Debug\net9.0\Alex Home Food.Business.pdb
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\bin\Debug\net9.0\Alex Home Food.Data.dll
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\bin\Debug\net9.0\Alex Home Food.Entity.dll
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\bin\Debug\net9.0\Alex Home Food.Data.pdb
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\bin\Debug\net9.0\Alex Home Food.Entity.pdb
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\obj\Debug\net9.0\Alex Home Food.Business.csproj.AssemblyReference.cache
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\obj\Debug\net9.0\Alex Home Food.Business.GeneratedMSBuildEditorConfig.editorconfig
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\obj\Debug\net9.0\Alex Home Food.Business.AssemblyInfoInputs.cache
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\obj\Debug\net9.0\Alex Home Food.Business.AssemblyInfo.cs
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\obj\Debug\net9.0\Alex Home Food.Business.csproj.CoreCompileInputs.cache
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\obj\Debug\net9.0\Alex Hom.9DE1E90A.Up2Date
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\obj\Debug\net9.0\Alex Home Food.Business.dll
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\obj\Debug\net9.0\refint\Alex Home Food.Business.dll
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\obj\Debug\net9.0\Alex Home Food.Business.pdb
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\obj\Debug\net9.0\ref\Alex Home Food.Business.dll
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\bin\Debug\net9.0\Alex Home Food.Business.runtimeconfig.json
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\obj\Debug\net9.0\Alex Home Food.Business.genruntimeconfig.cache
