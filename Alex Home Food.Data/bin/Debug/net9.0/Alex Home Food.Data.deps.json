@@ -1008,6 +1008,14 @@
           }
         }
       },
+      "Alex Home Food.DTOs/1.0.0": {
+        "runtime": {
+          "Alex Home Food.DTOs.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
       "Alex Home Food.Entity/1.0.0": {
         "runtime": {
           "Alex Home Food.Entity.dll": {
@@ -1576,6 +1584,11 @@
       "sha512": "sha512-IXoJOXIqc39AIe+CIR7koBtRGMiCt/LPM3lI+PELtDIy9XdyeSrwXFdWV9dzJ2Awl0paLWUaknLxFQ5HpHZUog==",
       "path": "system.windows.extensions/6.0.0",
       "hashPath": "system.windows.extensions.6.0.0.nupkg.sha512"
+    },
+    "Alex Home Food.DTOs/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
     },
     "Alex Home Food.Entity/1.0.0": {
       "type": "project",

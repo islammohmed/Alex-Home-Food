@@ -1599,6 +1599,16 @@
           }
         }
       },
+      "Alex Home Food.DTOs/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/Alex Home Food.DTOs.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Alex Home Food.DTOs.dll": {}
+        }
+      },
       "Alex Home Food.Entity/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v9.0",
@@ -4712,6 +4722,11 @@
         "useSharedDesignerContext.txt"
       ]
     },
+    "Alex Home Food.DTOs/1.0.0": {
+      "type": "project",
+      "path": "../Alex Home Food.DTOs/Alex Home Food.DTOs.csproj",
+      "msbuildProject": "../Alex Home Food.DTOs/Alex Home Food.DTOs.csproj"
+    },
     "Alex Home Food.Entity/1.0.0": {
       "type": "project",
       "path": "../Alex Home Food.Entity/Alex Home Food.Entity.csproj",
@@ -4720,6 +4735,7 @@
   },
   "projectFileDependencyGroups": {
     "net9.0": [
+      "Alex Home Food.DTOs >= 1.0.0",
       "Alex Home Food.Entity >= 1.0.0",
       "Microsoft.EntityFrameworkCore >= 9.0.8",
       "Microsoft.EntityFrameworkCore.SqlServer >= 9.0.8",
@@ -4758,6 +4774,9 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
+            "D:\\ITI\\APIs\\Learning\\Alex Home Food\\Alex Home Food.DTOs\\Alex Home Food.DTOs.csproj": {
+              "projectPath": "D:\\ITI\\APIs\\Learning\\Alex Home Food\\Alex Home Food.DTOs\\Alex Home Food.DTOs.csproj"
+            },
             "D:\\ITI\\APIs\\Learning\\Alex Home Food\\Alex Home Food.Entity\\Alex Home Food.Entity.csproj": {
               "projectPath": "D:\\ITI\\APIs\\Learning\\Alex Home Food\\Alex Home Food.Entity\\Alex Home Food.Entity.csproj"
             }

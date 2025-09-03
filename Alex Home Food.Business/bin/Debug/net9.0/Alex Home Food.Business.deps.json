@@ -1003,12 +1003,21 @@
       },
       "Alex Home Food.Data/1.0.0": {
         "dependencies": {
+          "Alex Home Food.DTOs": "1.0.0",
           "Alex Home Food.Entity": "1.0.0",
           "Microsoft.EntityFrameworkCore": "9.0.8",
           "Microsoft.EntityFrameworkCore.SqlServer": "9.0.8"
         },
         "runtime": {
           "Alex Home Food.Data.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Alex Home Food.DTOs/1.0.0": {
+        "runtime": {
+          "Alex Home Food.DTOs.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
@@ -1577,6 +1586,11 @@
       "hashPath": "system.windows.extensions.6.0.0.nupkg.sha512"
     },
     "Alex Home Food.Data/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Alex Home Food.DTOs/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

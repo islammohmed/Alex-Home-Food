@@ -15,6 +15,6 @@ namespace Alex_Home_Food.Data.Repositories.Interfaces
         Task AddAsync(T entity);
         void UpdateAsync(T entity);
         void DeleteAsync(T entity);
-        void SaveChangesAsync();
+        Task SaveChangesAsync();
     }
 }

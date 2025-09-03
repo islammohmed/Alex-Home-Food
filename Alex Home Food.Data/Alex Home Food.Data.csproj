@@ -17,6 +17,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\Alex Home Food.DTOs\Alex Home Food.DTOs.csproj" />
     <ProjectReference Include="..\Alex Home Food.Entity\Alex Home Food.Entity.csproj" />
   </ItemGroup>
 

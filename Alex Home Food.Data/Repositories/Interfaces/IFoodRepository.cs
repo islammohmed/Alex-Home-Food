@@ -7,7 +7,7 @@ using Alex_Home_Food.Entity.Food;
 
 namespace Alex_Home_Food.Data.Repositories.Interfaces
 {
-    public interface IFoodRepository
+    public interface IFoodRepository : IGenericRepository<Food>
     {
         Task<IEnumerable<Food>> GetAvailableFoodsAsync();
         Task<IEnumerable<Food>> GetFoodsByCategoryAsync(int categoryId);

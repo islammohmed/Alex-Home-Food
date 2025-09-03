@@ -1642,6 +1642,7 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v9.0",
         "dependencies": {
+          "Alex Home Food.DTOs": "1.0.0",
           "Alex Home Food.Entity": "1.0.0",
           "Microsoft.EntityFrameworkCore": "9.0.8",
           "Microsoft.EntityFrameworkCore.SqlServer": "9.0.8"
@@ -1651,6 +1652,16 @@
         },
         "runtime": {
           "bin/placeholder/Alex Home Food.Data.dll": {}
+        }
+      },
+      "Alex Home Food.DTOs/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/Alex Home Food.DTOs.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Alex Home Food.DTOs.dll": {}
         }
       },
       "Alex Home Food.Entity/1.0.0": {
@@ -4781,6 +4792,11 @@
       "type": "project",
       "path": "../Alex Home Food.Data/Alex Home Food.Data.csproj",
       "msbuildProject": "../Alex Home Food.Data/Alex Home Food.Data.csproj"
+    },
+    "Alex Home Food.DTOs/1.0.0": {
+      "type": "project",
+      "path": "../Alex Home Food.DTOs/Alex Home Food.DTOs.csproj",
+      "msbuildProject": "../Alex Home Food.DTOs/Alex Home Food.DTOs.csproj"
     },
     "Alex Home Food.Entity/1.0.0": {
       "type": "project",

@@ -80,7 +80,6 @@ D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.API\obj\Debug\net9.0\staticwe
 D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.API\obj\Debug\net9.0\staticwebassets.build.json.cache
 D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.API\obj\Debug\net9.0\staticwebassets.development.json
 D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.API\obj\Debug\net9.0\staticwebassets.build.endpoints.json
-D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.API\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
 D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.API\obj\Debug\net9.0\Alex Hom.9BD2F698.Up2Date
 D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.API\obj\Debug\net9.0\Alex Home Food.API.dll
 D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.API\obj\Debug\net9.0\refint\Alex Home Food.API.dll
@@ -169,3 +168,6 @@ D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.API\bin\Debug\net9.0\ru\Micro
 D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.API\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
 D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.API\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
 D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.API\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.API\obj\Debug\net9.0\Alex Home Food.API.sourcelink.json
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.API\bin\Debug\net9.0\Alex Home Food.DTOs.dll
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.API\bin\Debug\net9.0\Alex Home Food.DTOs.pdb

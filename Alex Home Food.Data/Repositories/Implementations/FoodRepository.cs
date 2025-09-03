@@ -10,10 +10,10 @@ using Microsoft.EntityFrameworkCore;
 
 namespace Alex_Home_Food.Data.Repositories.Implementations
 {
-    public class FoodRepository : IFoodRepository
+    public class FoodRepository : GenericRepository<Food>, IFoodRepository
     {
         private readonly AppDbContext _context;
-        public FoodRepository(AppDbContext context) 
+        public FoodRepository(AppDbContext context) : base(context)
         {
             _context = context;
         }

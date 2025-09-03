@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build results
+bin/
+obj/
+
+# Cache & temp files
+*.db
+*.cache
+*.log
+
+# dlls & pdbs generated
+*.dll
+*.pdb
+*.exe

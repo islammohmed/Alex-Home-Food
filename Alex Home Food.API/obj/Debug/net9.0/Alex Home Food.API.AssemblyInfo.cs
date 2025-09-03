@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Alex Home Food.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c0162e165aa0e4ca4861808f33ebaf0d9e577fe9")]
 [assembly: System.Reflection.AssemblyProductAttribute("Alex Home Food.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Alex Home Food.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

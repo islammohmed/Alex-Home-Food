@@ -17,3 +17,6 @@ D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\obj\Debug\net9.0\Ale
 D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\obj\Debug\net9.0\ref\Alex Home Food.Business.dll
 D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\bin\Debug\net9.0\Alex Home Food.Business.runtimeconfig.json
 D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\obj\Debug\net9.0\Alex Home Food.Business.genruntimeconfig.cache
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\obj\Debug\net9.0\Alex Home Food.Business.sourcelink.json
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\bin\Debug\net9.0\Alex Home Food.DTOs.dll
+D:\ITI\APIs\Learning\Alex Home Food\Alex Home Food.Business\bin\Debug\net9.0\Alex Home Food.DTOs.pdb

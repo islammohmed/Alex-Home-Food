@@ -30,7 +30,7 @@ namespace Alex_Home_Food.Data.Repositories.Implementations
 
         void IGenericRepository<T>.DeleteAsync(T entity)=> _dbSet.Remove(entity);
 
-        void IGenericRepository<T>.SaveChangesAsync()=> _context.SaveChanges(); 
+        async Task IGenericRepository<T>.SaveChangesAsync()=> await _context.SaveChangesAsync(); 
         public async Task AddAsync(T entity)=> await _dbSet.AddAsync(entity);
     }
 }

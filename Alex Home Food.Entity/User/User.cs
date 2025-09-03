@@ -12,7 +12,8 @@ namespace Alex_Home_Food.Entity.User
         public string? Name { get; set; }
         public string? Email { get; set; }
         public string? Password { get; set; }
-        public List<UserRole>? Roles { get; set; }
+        public List<UserUserRole>? UserRoles { get; set; }
         public List<UserAddress>? Addresses { get; set; }
+        public List<Order.Order>? Orders { get; set; }
     }
 }

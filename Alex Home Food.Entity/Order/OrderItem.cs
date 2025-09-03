@@ -9,6 +9,7 @@ namespace Alex_Home_Food.Entity.Order
     public class OrderItem
     {
         public int Id { get; set; }
+        public int OrderId { get; set; }
         public int FoodId { get; set; }
         public Food.Food? Food { get; set; } 
         public int Quantity { get; set; }
